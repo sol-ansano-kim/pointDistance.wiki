@@ -1,5 +1,5 @@
 [download latest version](https://github.com/sol-ansano-kim/pointDistance/archive/0.1.0.zip)<br><br>
-please change the nodeTypeID, this plugin uses some autodesk sample ID.
+Please change the nodeTypeID in plug-in/pointDistance.py (line 9), this plugin uses some maya sample ID.
 
 1. installation<br><br>
 add plugin path to MAYA_PLUG_IN_PATH<br>
