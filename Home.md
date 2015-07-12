@@ -1,4 +1,4 @@
-[download latest version](https://github.com/sol-ansano-kim/pointDistance/archive/0.1.0.zip)<br><br>
+[download latest version](https://github.com/sol-ansano-kim/pointDistance/archive/0.1.1.zip)<br><br>
 Please change the nodeTypeID in plug-in/pointDistance.py (line 9), this plugin uses ID of some maya example node.
 
 1. installation<br><br>
