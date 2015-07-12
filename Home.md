@@ -15,4 +15,4 @@ Select two vertices and run this command<br>
 `import pointDistanceTool`<br>
 `pointDistanceTool.Set()`<br>
 
-A pointDistance node will be created, and the node will calculate two vertices distance as outValue.
+A pointDistance node will be created, and the node will calculate distance between two vertices as outValue.
