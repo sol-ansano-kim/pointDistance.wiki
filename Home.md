@@ -1,4 +1,4 @@
-download latest version<br><br>
+[download latest version](https://github.com/sol-ansano-kim/pointDistance/archive/0.1.0.zip)<br><br>
 1. installation<br><br>
 add plugin path to MAYA_PLUG_IN_PATH<br>
 ex)<br>
@@ -9,7 +9,10 @@ add python command path to PYTHONPATH<br>
 ex)<br>
 `# using python sys module`<br>
 `import sys`<br>
-`sys.path.append(";......../pointDistance/python")`<br><br>
+`sys.path.append("......../pointDistance/python")`<br><br>
 2. run command<br>
+Select two vertices and run this command<br>
 `import pointDistanceTool`<br>
 `pointDistanceTool.Set()`<br>
+
+A pointDistance node will be created, and the node will calculate two vertices distance as outValue.
