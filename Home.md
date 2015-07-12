@@ -4,12 +4,12 @@ add plugin path to MAYA_PLUG_IN_PATH<br>
 ex)<br>
 `# using python os module`<br>
 `import os`<br>
-`os.environ["MAYA_PLUG_IN_PATH"] = os.environ["MAYA_PLUG_IN_PATH"] + ";......../pointDistance/plug-in"`<br><br>
+`os.environ["MAYA_PLUG_IN_PATH"] = os.environ["MAYA_PLUG_IN_PATH"] + ";< tool installed path >/pointDistance/plug-in"`<br><br>
 add python command path to PYTHONPATH<br>
 ex)<br>
 `# using python sys module`<br>
 `import sys`<br>
-`sys.path.append("......../pointDistance/python")`<br><br>
+`sys.path.append("< tool installed path >/pointDistance/python")`<br><br>
 2. run command<br>
 Select two vertices and run this command<br>
 `import pointDistanceTool`<br>
