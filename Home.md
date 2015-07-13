@@ -15,6 +15,6 @@ ex)<br>
 2. run command<br>
 Select two vertices and run this command<br>
 `import pointDistanceTool`<br>
-`pointDistanceTool.Set()`<br>
+`node_name = pointDistanceTool.Set()`<br>
 
 A pointDistance node will be created, and the node will calculate distance between two vertices as outValue.
